@@ -65,3 +65,19 @@ Model: RandomForest, Threshold 0.30...
 - **New customer (4, 15, 520) -> Segment 3 - At-Risk New**
 - **Spend Model: Ridge α=10, R²=0.9920, MAE=21.61**
 ## File: `segment_spend.py` | Output: `outputs/segments.csv`
+
+###Part D - Policy Assistant (RAG) + Evaluation
+
+What was built:
+Policy PDFs were split into 14 chunks, embedded with sentence-transformers, and stored in a FAISS index. For a user question, top-3 chunks are retrieved by cosine similarity and passed to the LLM as policy context. If best similarity is below threshold, the system replies "Not found in policy".
+## File : python policy_assistant.py
+Evaluation setup:
+10 test questions created: 8 Answerable, 2 Unanswerable
+Metric 1: Top-1 / Top-3 accuracy - is the correct chunk in top 1 / top 3?
+Metric 2: Calibration - can similarity score separate Answerable vs Unanswerable?
+Threshold = midpoint between mean Answerable similarity and mean Unanswerable similarity
+Results : Metric Result Total chunks-14, Answerable questions- 8 , Unanswerable questions-2, Top-1 accuracy-6/8 = 75%, Top-3 accuracy-7/8 = 87.5% ,Keyword baseline Top-1-6/8 = 75% , Answerable similarity range-0.156 to 0.470 , Answerable similarity mean - 0.255 , Unanswerable similarity-[0.338, 0.398], Threshold-0.277, Margin-0.241 - NARROW.
+Interpretation:
+Retrieval works well - correct policy is found in top-3 in 87.5% cases, same as keyword baseline for Top-1. However calibration is NARROW / poor. Unanswerable questions got higher similarity (0.338, 0.398) than some Answerable questions (lowest 0.156). This means a single similarity threshold cannot cleanly separate "I know" vs "I don't know", so the system may answer unanswerable questions with wrong policy.
+Limitation / Future work:
+Small test set (10 questions, 14 chunks). Threshold needs tuning on larger data, or add an LLM-based "answerable / not answerable" check instead of only similarity threshold.
