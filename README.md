@@ -53,7 +53,10 @@ python load_to_db.py
 **Preprocessing:** Imputer + Scaler + OneHot fit ONLY on train
 **Leakage Safety:** No imputer, scaler, encoder or threshold search saw test rows. Order used: fit on train -> tune threshold on validation -> final evaluate on test only.
 **Outputs:** outputs/churn_model.joblib, outputs/test_scores.csv (480 rows)
-
+## Files : churn_model.py - Churn model training (Random Forest)
+             app.py - Churn prediction app
+             analysis.py - Data analysis
+Model: RandomForest, Threshold 0.30...
 
 ## Part C - Segmentation & Spend Model
 
@@ -61,4 +64,4 @@ python load_to_db.py
 - Segments: Light Users (593), Stable Core (543), Premium Loyal (480), At-Risk New (784)
 - **New customer (4, 15, 520) -> Segment 3 - At-Risk New**
 - **Spend Model: Ridge α=10, R²=0.9920, MAE=21.61**
-- File: `segment_spend.py` | Output: `outputs/segments.csv`
+## File: `segment_spend.py` | Output: `outputs/segments.csv`
