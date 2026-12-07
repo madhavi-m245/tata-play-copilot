@@ -1,5 +1,6 @@
-# Tata Play - Data Analysis (Part A)
+# Tata Play - Data Analysis 
 
+(Part A)
 ## Project Overview
 Cleaned Tata Play subscribers, recharges, and plans data and loaded it into a SQLite database.
 
@@ -25,7 +26,8 @@ python load_to_db.py
 - subscribers (2400 rows)
 - recharges (12985 rows)
 - plans
-## Task 7: Final Model - Results
+
+## Part B Churn Prediction: Final Model - Results
 
 **Model:** RandomForest (GridSearchCV, 5-fold CV)
 **Best Params:** n_estimators=100, max_depth=10, min_samples_leaf=1
@@ -51,3 +53,12 @@ python load_to_db.py
 **Preprocessing:** Imputer + Scaler + OneHot fit ONLY on train
 **Leakage Safety:** No imputer, scaler, encoder or threshold search saw test rows. Order used: fit on train -> tune threshold on validation -> final evaluate on test only.
 **Outputs:** outputs/churn_model.joblib, outputs/test_scores.csv (480 rows)
+
+
+## Part C - Segmentation & Spend Model
+
+- **K=4** selected (Elbow: Inertia 2813 -> 2193)
+- Segments: Light Users (593), Stable Core (543), Premium Loyal (480), At-Risk New (784)
+- **New customer (4, 15, 520) -> Segment 3 - At-Risk New**
+- **Spend Model: Ridge α=10, R²=0.9920, MAE=21.61**
+- File: `segment_spend.py` | Output: `outputs/segments.csv`
