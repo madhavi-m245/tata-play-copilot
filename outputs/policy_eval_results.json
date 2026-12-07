@@ -1,0 +1,115 @@
+{
+  "threshold": 0.2770945870203141,
+  "results": [
+    {
+      "question": "How do I cancel my Tata Play subscription?",
+      "expected": "cancellation_policy.txt",
+      "top1": "recharge_and_refund_policy.txt",
+      "top1_similarity": 0.156,
+      "top3": [
+        "recharge_and_refund_policy.txt",
+        "recharge_and_refund_policy.txt",
+        "technical_support_policy.txt"
+      ]
+    },
+    {
+      "question": "What happens if I cancel and will I get a refund?",
+      "expected": "cancellation_policy.txt",
+      "top1": "recharge_and_refund_policy.txt",
+      "top1_similarity": 0.178,
+      "top3": [
+        "recharge_and_refund_policy.txt",
+        "recharge_and_refund_policy.txt",
+        "cancellation_policy.txt"
+      ]
+    },
+    {
+      "question": "How do I change my Tata Play plan?",
+      "expected": "plan_change_policy.txt",
+      "top1": "plan_change_policy.txt",
+      "top1_similarity": 0.375,
+      "top3": [
+        "plan_change_policy.txt",
+        "plan_change_policy.txt",
+        "technical_support_policy.txt"
+      ]
+    },
+    {
+      "question": "Can I upgrade or downgrade my pack?",
+      "expected": "plan_change_policy.txt",
+      "top1": "plan_change_policy.txt",
+      "top1_similarity": 0.217,
+      "top3": [
+        "plan_change_policy.txt",
+        "retention_offers_policy.txt",
+        "retention_offers_policy.txt"
+      ]
+    },
+    {
+      "question": "How do I recharge and what is the refund policy?",
+      "expected": "recharge_and_refund_policy.txt",
+      "top1": "recharge_and_refund_policy.txt",
+      "top1_similarity": 0.47,
+      "top3": [
+        "recharge_and_refund_policy.txt",
+        "recharge_and_refund_policy.txt",
+        "cancellation_policy.txt"
+      ]
+    },
+    {
+      "question": "What retention offers are available if I want to cancel?",
+      "expected": "retention_offers_policy.txt",
+      "top1": "retention_offers_policy.txt",
+      "top1_similarity": 0.239,
+      "top3": [
+        "retention_offers_policy.txt",
+        "retention_offers_policy.txt",
+        "recharge_and_refund_policy.txt"
+      ]
+    },
+    {
+      "question": "My set top box is not working how do I get technical support?",
+      "expected": "technical_support_policy.txt",
+      "top1": "technical_support_policy.txt",
+      "top1_similarity": 0.242,
+      "top3": [
+        "technical_support_policy.txt",
+        "cancellation_policy.txt",
+        "plan_change_policy.txt"
+      ]
+    },
+    {
+      "question": "How do I contact support for signal issues?",
+      "expected": "technical_support_policy.txt",
+      "top1": "technical_support_policy.txt",
+      "top1_similarity": 0.159,
+      "top3": [
+        "technical_support_policy.txt",
+        "technical_support_policy.txt",
+        "plan_change_policy.txt"
+      ]
+    },
+    {
+      "question": "What is the capital of Mars?",
+      "expected": "none",
+      "top1": "recharge_and_refund_policy.txt",
+      "top1_similarity": 0.338,
+      "top3": [
+        "recharge_and_refund_policy.txt",
+        "cancellation_policy.txt",
+        "cancellation_policy.txt"
+      ]
+    },
+    {
+      "question": "What is the recipe for biryani?",
+      "expected": "none",
+      "top1": "recharge_and_refund_policy.txt",
+      "top1_similarity": 0.398,
+      "top3": [
+        "recharge_and_refund_policy.txt",
+        "cancellation_policy.txt",
+        "retention_offers_policy.txt"
+      ]
+    }
+  ]
+}
