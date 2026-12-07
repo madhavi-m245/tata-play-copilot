@@ -1,0 +1,60 @@
+--- OVERALL CHURN ---
+Total: 2400
+Churned: 514
+Churn Rate %: 21.42
+
+--- CITY-WISE CHURN % ---
+city
+Madras        30.14
+Bangalore     29.82
+Hyd           29.41
+chennai       29.11
+Mumbai        23.74
+hyderabad     22.92
+Hyderabad     22.70
+Pune          22.50
+Bengaluru     21.58
+Delhi         21.11
+Chennai       20.92
+pune          20.45
+Bombay        19.78
+delhi         19.51
+Kolkata       19.39
+bengaluru     17.78
+PUNE          14.63
+mumbai        14.58
+BENGALURU     13.95
+New Delhi     13.10
+kolkata       12.50
+Calcutta      11.54
+Name: churned, dtype: float64
+
+--- PLAN-WISE CHURN % ---
+plan_id
+P01    26.32
+P02    25.72
+P03    22.86
+P04    20.48
+P05    16.10
+P06    11.40
+Name: churned, dtype: float64
+
+--- PAYMENT MODE-WISE CHURN % ---
+payment_mode
+Cash          35.37
+NetBanking    18.75
+Card          18.35
+UPI           17.95
+Name: churned, dtype: float64
+
+--- AVG MONTHLY RECHARGE: Churned vs Stayed ---
+churned
+0    573.57
+1    497.61
+Name: monthly_recharge_inr, dtype: float64
+
+--- AVG TENURE: Churned vs Stayed ---
+churned
+0    24.15
+1    16.25
+Name: tenure_months, dtype: float64
