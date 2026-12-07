@@ -28,9 +28,9 @@ python load_to_db.py
 ## Task 7: Final Model - Results
 
 **Model:** RandomForest (GridSearchCV, 5-fold CV)
-**Best Params:** n_estimators=200, max_depth=None, min_samples_leaf=1
-**Best CV F1:** 0.427 +/- 0.034
-
+**Best Params:** n_estimators=100, max_depth=10, min_samples_leaf=1
+**Best CV F1:** 0.381 +/- 0.020
+**Grid Search Logistic:** Best CV F1 0.454 +/- 0.050 (Best: C=10.0)
 **Threshold:** 0.30 (selected on TRAIN cost, not test)
 
 **Test Results @ 0.30 (480 rows):**
@@ -49,4 +49,5 @@ python load_to_db.py
 
 **Leakage Excluded:** closure_request_logged, next_cycle_recharge_inr
 **Preprocessing:** Imputer + Scaler + OneHot fit ONLY on train
+**Leakage Safety:** No imputer, scaler, encoder or threshold search saw test rows. Order used: fit on train -> tune threshold on validation -> final evaluate on test only.
 **Outputs:** outputs/churn_model.joblib, outputs/test_scores.csv (480 rows)
